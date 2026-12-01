@@ -98,8 +98,12 @@ function createExternalLink(url, className, label) {
 
   link.className = className;
   link.href = parsedUrl.href;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
+  if (String(url).trim() === "#") {
+    link.href = "#";
+  } else {
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+  }
 
   if (label) {
     link.append(label);

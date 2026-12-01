@@ -67,13 +67,19 @@ def external_url(value: object) -> str | None:
     return url if urlparse(url).scheme in {"http", "https"} else None
 
 
+def paper_url(value: object) -> str | None:
+    """Allow # as a same-page placeholder until the official link is public."""
+    return "#" if str(value or "").strip() == "#" else external_url(value)
+
+
 def render_paper(paper: dict[str, object]) -> str:
     title = html.escape(str(paper.get("title", "")))
-    link = external_url(paper.get("link"))
+    link = paper_url(paper.get("link"))
     if link:
+        target = ' target="_blank" rel="noopener noreferrer"' if link != "#" else ""
         title = (
-            f'<a class="paper-title-link" href="{html.escape(link, quote=True)}" '
-            f'target="_blank" rel="noopener noreferrer">{title}</a>'
+            f'<a class="paper-title-link" href="{html.escape(link, quote=True)}"'
+            f'{target}>{title}</a>'
         )
     tag = paper.get("tag")
     tag_markup = f'<strong class="paper-tag">[{html.escape(str(tag))}]</strong> ' if tag else ""
@@ -174,13 +180,15 @@ def render_research_links(content: str) -> str:
             for paper in section["papers"]:
                 if paper["area"] != area:
                     continue
-                url = external_url(paper["link"])
+                url = paper_url(paper.get("link"))
+                tag = f'[{html.escape(paper["tag"])}]'
                 if not url:
-                    raise ValueError(f'Missing official link: {paper["title"]}')
+                    links.append(tag)
+                    continue
+                target = ' target="_blank" rel="noopener noreferrer"' if url != "#" else ""
                 links.append(
                     f'<a href="{html.escape(url, quote=True)}" '
-                    f'title="{html.escape(paper["title"], quote=True)}" target="_blank" '
-                    f'rel="noopener noreferrer">[{html.escape(paper["tag"])}]</a>'
+                    f'title="{html.escape(paper["title"], quote=True)}"{target}>{tag}</a>'
                 )
         content = replace_placeholder(
             content, f"<!-- include: research/{area} -->",

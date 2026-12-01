@@ -3,6 +3,29 @@
     "year": 2026,
     "papers": [
       {
+        "title": "Repurposing Off-the-Shelf Vision Models for Image Manipulation Localization",
+        "link": "#",
+        "tag": "AAAI'27B",
+        "area": "Multimedia Forensics",
+        "authors": "Zhengxuan Zhang, Keji Song, Junmin Hu, Ao Luo, <b>Yuezun Li</b><sup>#</sup>",
+        "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027.",
+        "arxiv": "https://arxiv.org/pdf/2604.09096",
+        "code": "https://github.com/OUC-VAS/ReVi",
+        "scholar": "v0Qt7BAAAAAJ:9Nmd_mFXekcC",
+        "selected": 1
+      },
+
+      {
+        "title": "GICVerse: Disentangled Latent Modeling for Geometric Image Correction",
+        "link": "#",
+        "tag": "AAAI'27A",
+        "area": "Visual Analysis",
+        "authors": "Zhuoyuan Chen, Xin Li, Ao Luo, Fan Yang, Cong Li, <b>Yuezun Li</b>, Zhaoquan Yuan",
+        "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027.",
+        "selected": 0
+      },
+
+      {
         "title": "Generalizing Video DeepFake Detection by Self-generated Audio-Visual Pseudo-Fakes",
         "link": "https://doi.org/10.1145/3767308.3835941",
         "tag": "ACM MM'26",
