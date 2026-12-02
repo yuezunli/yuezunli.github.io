@@ -5,7 +5,7 @@
       {
         "title": "Repurposing Off-the-Shelf Vision Models for Image Manipulation Localization",
         "link": "#",
-        "tag": "AAAI'27B",
+        "tag": "AAAI'27",
         "area": "Multimedia Forensics",
         "authors": "Zhengxuan Zhang, Keji Song, Junmin Hu, Ao Luo, <b>Yuezun Li</b><sup>#</sup>",
         "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027.",
@@ -18,7 +18,7 @@
       {
         "title": "GICVerse: Disentangled Latent Modeling for Geometric Image Correction",
         "link": "#",
-        "tag": "AAAI'27A",
+        "tag": "AAAI'27",
         "area": "Visual Analysis",
         "authors": "Zhuoyuan Chen, Xin Li, Ao Luo, Fan Yang, Cong Li, <b>Yuezun Li</b>, Zhaoquan Yuan",
         "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027.",
@@ -134,7 +134,7 @@
       {
         "title": "Forensics Adapter: Adapting CLIP for Generalizable Face Forgery Detection",
         "link": "https://doi.org/10.1109/cvpr52734.2025.01789",
-        "tag": "CVPR'25B",
+        "tag": "CVPR'25",
         "area": "Multimedia Forensics",
         "authors": "Xinjie Cui, <b>Yuezun Li</b><sup>#</sup>, Ao Luo, Jiaran Zhou, Junyu Dong",
         "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2025.",
@@ -147,7 +147,7 @@
       {
         "title": "Where the Devil Hides: Deepfake Detectors Can No Longer Be Trusted",
         "link": "https://doi.org/10.1109/cvpr52734.2025.00819",
-        "tag": "CVPR'25A",
+        "tag": "CVPR'25",
         "area": "Model Security",
         "authors": "Shuaiwei Yuan, Junyu Dong, <b>Yuezun Li</b><sup>#</sup>",
         "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2025.",
@@ -177,7 +177,7 @@
       {
         "title": "PhyTracker: An Online Tracker for Phytoplankton",
         "link": "https://doi.org/10.1109/tcsvt.2024.3498349",
-        "tag": "TCSVT'24B",
+        "tag": "TCSVT'24",
         "area": "Visual Analysis",
         "authors": "Yang Yu, Qingxuan Lv, <b>Yuezun Li</b><sup>#</sup>, Zhiqiang Wei, Junyu Dong<sup>#</sup>",
         "venue": "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2024.",
@@ -224,7 +224,7 @@
       {
         "title": "FastForensics: Efficient Two-Stream Design for Real-Time Image Manipulation Detection",
         "link": "https://bmvc2024.org/proceedings/339/",
-        "tag": "BMVC'24B",
+        "tag": "BMVC'24",
         "area": "Multimedia Forensics",
         "authors": "Yangxiang Zhang, <b>Yuezun Li</b><sup>#</sup>, Ao Luo, Jiaran Zhou, Junyu Dong",
         "venue": "British Machine Vision Conference (BMVC), 2024.",
@@ -236,7 +236,7 @@
       {
         "title": "Mumpy: Multilateral Temporal-view Pyramid Transformer for Video Inpainting Detection",
         "link": "https://bmvc2024.org/proceedings/318/",
-        "tag": "BMVC'24A",
+        "tag": "BMVC'24",
         "area": "Multimedia Forensics",
         "authors": "Ying Zhang, <b>Yuezun Li</b><sup>#</sup>, Bo Peng, Jiaran Zhou, Huiyu Zhou, Junyu Dong",
         "venue": "British Machine Vision Conference (BMVC), 2024.",
@@ -248,7 +248,7 @@
       {
         "title": "DomainForensics: Exposing Face Forgery across Domains via Bi-directional Adaptation",
         "link": "https://doi.org/10.1109/tifs.2024.3426317",
-        "tag": "TIFS'24B",
+        "tag": "TIFS'24",
         "area": "Multimedia Forensics",
         "authors": "Qingxuan Lv, <b>Yuezun Li</b><sup>#</sup>, Junyu Dong<sup>#</sup>, Sheng Chen, Hui Yu, Huiyu Zhou, Shu Zhang",
         "venue": "IEEE Transactions on Information Forensics and Security (TIFS), 2024.",
@@ -271,7 +271,7 @@
       {
         "title": "COMICS: End-to-end Bi-grained Contrastive Learning for Multi-face Forgery Detection",
         "link": "https://doi.org/10.1109/tcsvt.2024.3405563",
-        "tag": "TCSVT'24A",
+        "tag": "TCSVT'24",
         "area": "Multimedia Forensics",
         "authors": "Cong Zhang, Honggang Qi, Shuhui Wang, <b>Yuezun Li</b><sup>#</sup>, Siwei Lyu",
         "venue": "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2024.",
@@ -283,7 +283,7 @@
       {
         "title": "ForensicsForest Family: A Series of Multi-scale Hierarchical Cascade Forests for Detecting GAN-generated Faces",
         "link": "https://doi.org/10.1109/tifs.2024.3395013",
-        "tag": "TIFS'24A",
+        "tag": "TIFS'24",
         "area": "Multimedia Forensics",
         "authors": "Jiucui Lu, Jiaran Zhou<sup>#</sup>, Junyu Dong, Bin Li, Siwei Lyu, <b>Yuezun Li</b><sup>#</sup>",
         "venue": "IEEE Transactions on Information Forensics and Security (TIFS), 2024. (Extended from ICME 2023)",
@@ -329,7 +329,7 @@
       {
         "title": "LandmarkBreaker: A proactive method to obstruct DeepFakes via disrupting facial landmark extraction",
         "link": "https://doi.org/10.1016/j.cviu.2024.103935",
-        "tag": "CVIU'24B",
+        "tag": "CVIU'24",
         "area": "Multimedia Forensics",
         "authors": "<b>Yuezun Li</b>, Pu Sun, Honggang Qi, Siwei Lyu",
         "venue": "Computer Vision and Image Understanding (CVIU), 2024. (Extended from WIFS2020)",
@@ -351,7 +351,7 @@
       {
         "title": "AdaNI: Adaptive Noise Injection to Improve Adversarial Robustness",
         "link": "https://doi.org/10.1016/j.cviu.2023.103855",
-        "tag": "CVIU'24A",
+        "tag": "CVIU'24",
         "area": "Model Security",
         "authors": "<b>Yuezun Li</b>, Cong Zhang, Honggang Qi, Siwei Lyu",
         "venue": "Computer Vision and Image Understanding (CVIU), 2024.",
@@ -399,7 +399,7 @@
       {
         "title": "Forensics Forest: Multi-scale Hierarchical Cascade Forest for Detecting GAN-generated Faces",
         "link": "https://doi.org/10.1109/icme55011.2023.00394",
-        "tag": "ICME'23B",
+        "tag": "ICME'23",
         "area": "Multimedia Forensics",
         "authors": "Jiucui Lu, <b>Yuezun Li</b><sup>#</sup>, Jiaran Zhou, Bin Li, Siwei Lyu.",
         "venue": "IEEE International Conference on Multimedia and Expo (ICME), 2023. <b>(Oral)</b>",
@@ -409,7 +409,7 @@
       {
         "title": "Face Poison: Obstructing DeepFakes by Disrupting Face Detection",
         "link": "https://doi.org/10.1109/icme55011.2023.00213",
-        "tag": "ICME'23A",
+        "tag": "ICME'23",
         "area": "Multimedia Forensics",
         "authors": "<b>Yuezun Li</b>, Jiaran Zhou, Siwei Lyu.",
         "venue": "IEEE International Conference on Multimedia and Expo (ICME), 2023.",
@@ -615,7 +615,7 @@
       {
         "title": "De-identification Without Losing Faces",
         "link": "https://doi.org/10.1145/3335203.3335719",
-        "tag": "IHMMSec'19B",
+        "tag": "IHMMSec'19",
         "area": "Model Security",
         "authors": "<b>Yuezun Li</b>, Siwei Lyu",
         "venue": "ACM Workshop on Information Hiding and Multimedia Security (IHMMSec), 2019.",
@@ -625,7 +625,7 @@
       {
         "title": "Exposing GAN-synthesized Faces Using Landmark Locations",
         "link": "https://doi.org/10.1145/3335203.3335724",
-        "tag": "IHMMSec'19A",
+        "tag": "IHMMSec'19",
         "area": "Multimedia Forensics",
         "authors": "Xin Yang, <b>Yuezun Li</b>, Honggang Qi, Siwei Lyu",
         "venue": "ACM Workshop on Information Hiding and Multimedia Security (IHMMSec), 2019.",

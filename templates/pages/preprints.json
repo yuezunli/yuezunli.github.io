@@ -2,7 +2,7 @@
   {
     "title": "Iterative Collaborative Source-free Adaptation for Unseen Face Forgery Detection",
     "link": "https://arxiv.org/pdf/2611.35425",
-    "tag": "ArXiv'26E",
+    "tag": "ArXiv'26",
     "area": "Multimedia Forensics",
     "authors": "Hanqing Huang, Junlin Lai, Keji Song, Jiaran Zhou, Yanbo Fan, <b>Yuezun Li</b><sup>#</sup>",
     "venue": "arXiv:2611.35425, 2026.",
@@ -14,7 +14,7 @@
   {
     "title": "Spatiotemporal Message Flow Adapter for Generalizable Face Forgery Detection",
     "link": "https://arxiv.org/abs/2611.35885",
-    "tag": "ArXiv'26D",
+    "tag": "ArXiv'26",
     "area": "Multimedia Forensics",
     "authors": "Kairui Shang, Xiang Wang, Jiaran Zhou, <b>Yuezun Li</b><sup>#</sup>",
     "venue": "arXiv:2611.35885, 2026.",
@@ -26,7 +26,7 @@
   {
     "title": "Generalizable Face Forgery Detection via Separable Prompt Learning",
     "link": "https://arxiv.org/abs/2604.17307",
-    "tag": "ArXiv'26C",
+    "tag": "ArXiv'26",
     "area": "Multimedia Forensics",
     "authors": "Enrui Yang, Baoyuan Wu, <b>Yuezun Li</b><sup>#</sup>",
     "venue": "arXiv:2604.17307, 2026.",
@@ -38,7 +38,7 @@
   {
     "title": "Detecting Diffusion-generated Images via Dynamic Assembly Forests",
     "link": "https://arxiv.org/abs/2604.09106",
-    "tag": "ArXiv'26B",
+    "tag": "ArXiv'26",
     "area": "Multimedia Forensics",
     "authors": "Mengxin Fu, <b>Yuezun Li</b><sup>#</sup>",
     "venue": "arXiv:2604.09106, 2026.",
@@ -50,7 +50,7 @@
   {
     "title": "Celeb-DF++: A Large-scale Challenging Video DeepFake Benchmark for Generalizable Forensics",
     "link": "https://arxiv.org/abs/2507.18015",
-    "tag": "ArXiv'25B",
+    "tag": "ArXiv'25",
     "area": "Multimedia Forensics",
     "authors": "<b>Yuezun Li</b><sup>#</sup>, Delong Zhu, Xinjie Cui, Siwei Lyu",
     "venue": "arXiv:2507.18015, 2025.",
@@ -61,7 +61,7 @@
   {
     "title": "Texture, Shape, Order, and Relation Matter: A New Transformer Design for Sequential DeepFake Detection",
     "link": "https://arxiv.org/abs/2404.13873",
-    "tag": "ArXiv'25A",
+    "tag": "ArXiv'25",
     "area": "Multimedia Forensics",
     "authors": "Yunfei Li, <b>Yuezun Li</b><sup>#</sup>, Baoyuan Wu, Junyu Dong, Guopu Zhu, Siwei Lyu",
     "venue": "arXiv:2404.13873, 2025 (WACV 2025 extended)",

@@ -5,6 +5,7 @@ from __future__ import annotations
 import html
 import json
 import re
+from collections import Counter
 from pathlib import Path
 from string import Template
 from textwrap import dedent
@@ -81,7 +82,7 @@ def render_paper(paper: dict[str, object]) -> str:
             f'<a class="paper-title-link" href="{html.escape(link, quote=True)}"'
             f'{target}>{title}</a>'
         )
-    tag = paper.get("tag")
+    tag = paper.get("display_tag", paper.get("tag"))
     tag_markup = f'<strong class="paper-tag">[{html.escape(str(tag))}]</strong> ' if tag else ""
     parts = [
         '<div class="paper-item">',
@@ -124,6 +125,38 @@ def load_json(filename: str) -> object:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def tag_suffix(index: int) -> str:
+    """Convert a zero-based position to A..Z, AA..AZ, BA, etc."""
+    suffix = ""
+    index += 1
+    while index:
+        index, remainder = divmod(index - 1, 26)
+        suffix = chr(ord("A") + remainder) + suffix
+    return suffix
+
+
+def assign_display_tags(papers: list[dict[str, object]]) -> None:
+    """Number matching venue/year tags in source order, before filtering."""
+    bases = [str(paper.get("tag") or "").strip() for paper in papers]
+    totals = Counter(bases)
+    positions = Counter()
+    for paper, base in zip(papers, bases):
+        suffix = tag_suffix(positions[base]) if base and totals[base] > 1 else ""
+        paper["display_tag"] = base + suffix
+        positions[base] += 1
+
+
+def load_publication_data(filename: str) -> object:
+    """Compute display-only tags without changing the JSON files or base tags."""
+    data = load_json(filename)
+    papers = (
+        [paper for section in data for paper in section["papers"]]
+        if filename == "publications.json" else data
+    )
+    assign_display_tags(papers)
+    return data
+
+
 def render_publication_sections(sections: list[dict[str, object]], selected: bool) -> str:
     output = []
     for section in sections:
@@ -143,8 +176,8 @@ def render_publication_sections(sections: list[dict[str, object]], selected: boo
 
 
 def render_publications_page(content: str) -> str:
-    publications = load_json("publications.json")
-    preprints = load_json("preprints.json")
+    publications = load_publication_data("publications.json")
+    preprints = load_publication_data("preprints.json")
     content = replace_placeholder(
         content,
         SELECTED_PUBLICATIONS_PLACEHOLDER,
@@ -173,7 +206,7 @@ def render_page_fragments(content: str, directory: str, names: tuple[str, ...]) 
 
 
 def render_research_links(content: str) -> str:
-    publications = load_json("publications.json")
+    publications = load_publication_data("publications.json")
     for area in ("Multimedia Forensics", "Model Security", "Visual Analysis"):
         links = []
         for section in publications:
@@ -181,7 +214,7 @@ def render_research_links(content: str) -> str:
                 if paper["area"] != area:
                     continue
                 url = paper_url(paper.get("link"))
-                tag = f'[{html.escape(paper["tag"])}]'
+                tag = f'[{html.escape(paper["display_tag"])}]'
                 if not url:
                     links.append(tag)
                     continue

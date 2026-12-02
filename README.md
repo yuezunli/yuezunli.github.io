@@ -10,8 +10,14 @@ Publication data is stored in `templates/pages/publications.json` and
 
 Each accepted publication has an official `link`, a venue/year `tag`, and one
 `area`: `Multimedia Forensics`, `Model Security`, or `Visual Analysis`.
-Use A/B suffixes for papers at the same venue in the same year, following their
-JSON order. The build displays tags and linked titles in the publication lists
+Store only the base `tag`, such as `CVPR'25` or `ArXiv'26`, without letter suffixes.
+The build automatically adds A/B/C suffixes for matching venue/year tags in JSON
+order (continuing with AA/AB after Z); a single paper keeps the base tag.
+Numbering happens before filtering so Selected, All and Research agree.
+Preprints use the same numbering rule but do not appear on Research.
+Reordering, adding or removing papers can change the assigned letters.
+Generated suffixes are never written back to JSON.
+The build displays tags and linked titles in the publication lists
 and groups all publication tags by area on the Research page (`research.html`).
 Until an official link is available, set `link` to `"#"` for a same-page link
 (scrolls to the top), or `""` for plain, non-clickable titles and Research tags.
