@@ -68,17 +68,5 @@
     "arxiv": "https://arxiv.org/pdf/2404.13873",
     "code": "https://github.com/OUC-VAS/TSOM",
     "scholar": "v0Qt7BAAAAAJ:35r97b3x0nAC"
-  },
-
-  {
-    "title": "Active Fake: DeepFake Camouflage",
-    "link": "https://arxiv.org/abs/2409.03200",
-    "tag": "ArXiv'24",
-    "area": "Model Security",
-    "authors": "Pu Sun, Honggang Qi<sup>#</sup>, <b>Yuezun Li</b><sup>#</sup>",
-    "venue": "arXiv:2409.03200, 2024.",
-    "arxiv": "https://arxiv.org/pdf/2409.03200",
-    "code": "",
-    "scholar": "v0Qt7BAAAAAJ:SdhP9T11ey4C"
   }
 ]

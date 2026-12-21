@@ -94,6 +94,10 @@ def render_paper(paper: dict[str, object]) -> str:
         f'      {formatted_text(paper.get("venue"))}<br />',
     ]
 
+    comments = str(paper.get("comments") or "").strip()
+    if comments:
+        parts.append(f'      <span class="paper-comments">{formatted_text(comments)}</span>')
+
     arxiv = external_url(paper.get("arxiv"))
     if arxiv:
         parts.append(

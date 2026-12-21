@@ -1444,6 +1444,20 @@ table{table-layout:fixed;word-break:break-all;} */
   margin-left: 1em;
 }
 
+.paper-comments {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 4px 0;
+  padding: 3px 7px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #555;
+  background-color: #f3f3f3;
+  overflow-wrap: anywhere;
+}
+
 .paper-title {
   font-weight: normal;
   font-size: 15px;

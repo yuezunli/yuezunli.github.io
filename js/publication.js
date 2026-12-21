@@ -143,6 +143,14 @@ function createPaperElement(paperData) {
   appendFormattedText(details, paperData.venue);
   appendLineBreak(details);
 
+  const comments = String(paperData.comments || "").trim();
+  if (comments) {
+    const note = document.createElement("span");
+    note.className = "paper-comments";
+    appendFormattedText(note, comments);
+    details.appendChild(note);
+  }
+
   if (paperData.arxiv) {
     const arxivLink = createExternalLink(
       paperData.arxiv,
